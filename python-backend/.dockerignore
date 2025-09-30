@@ -1,0 +1,147 @@
+# Python# Python cache files
+
+__pycache__/__pycache__/
+
+*.py[cod]*.py[cod]
+
+*$py.class*$py.class
+
+*.so*.so
+
+.Python.Python
+
+build/build/
+
+develop-eggs/develop-eggs/
+
+dist/dist/
+
+downloads/downloads/
+
+eggs/eggs/
+
+.eggs/.eggs/
+
+lib/lib/
+
+lib64/lib64/
+
+parts/parts/
+
+sdist/sdist/
+
+var/var/
+
+wheels/wheels/
+
+pip-wheel-metadata/*.egg-info/
+
+share/python-wheels/.installed.cfg
+
+*.egg-info/*.egg
+
+.installed.cfgMANIFEST
+
+*.egg
+
+MANIFEST# Virtual environments
+
+.env
+
+# Virtual environments.venv
+
+.envenv/
+
+.venvvenv/
+
+env/ENV/
+
+venv/env.bak/
+
+ENV/venv.bak/
+
+env.bak/
+
+venv.bak/# IDE files
+
+.vscode/
+
+# IDE.idea/
+
+.vscode/*.swp
+
+.idea/*.swo
+
+*.swp*~
+
+*.swo
+
+*~# OS files
+
+.DS_Store
+
+# OS.DS_Store?
+
+.DS_Store._*
+
+.DS_Store?.Spotlight-V100
+
+._*.Trashes
+
+.Spotlight-V100ehthumbs.db
+
+.TrashesThumbs.db
+
+ehthumbs.db
+
+Thumbs.db# Git
+
+.git/
+
+# Git.gitignore
+
+.git
+
+.gitignore# Docker
+
+Dockerfile
+
+# Docker.dockerignore
+
+Dockerfile*docker-compose*.yml
+
+docker-compose*
+
+.dockerignore# Documentation
+
+README.md
+
+# Documentation*.md
+
+README.md
+
+*.md# Test files
+
+tests/
+
+# Logstest_*.py
+
+*.log*_test.py
+
+logs/
+
+# Logs
+
+# Testing*.log
+
+.coveragelogs/
+
+.pytest_cache/
+
+.tox/# Temporary files
+
+coverage.xmltmp/
+
+*.covertemp/
+*.py,cover
+.hypothesis/
